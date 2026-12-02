@@ -78,6 +78,10 @@ This project also helped me understand how the `includes()` method works and how
 
 This project is part of my structured JavaScript learning journey, focused on developing practical programming skills through progressively more challenging projects.
 
+## Live Demo 
+
+https://aledjan1.github.io/Vowel-Counter/
+
 ## Author
 
 GitHub: [aledjan1](https://github.com/aledjan1)
