@@ -1,0 +1,160 @@
+
+/* General settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9e8e2;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    max-width: 480px;
+    background-color: #ffffff;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* Heading */
+h1 {
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* Input field group */
+.input-group {
+    margin-bottom: 16px;
+}
+
+/* Field name */
+label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Text input field */
+textarea {
+    width: 100%;
+    min-height: 130px;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 16px;
+    line-height: 1.5;
+    resize: vertical;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+textarea:focus {
+    border-color: #4d716b;
+}
+
+textarea::placeholder {
+    color: #999;
+}
+
+/* Field with an error */
+textarea.error {
+    border-color: #c94c4c;
+}
+
+/* Error message */
+.error-message {
+    color: #c94c4c;
+    font-size: 13px;
+    margin-top: 6px;
+    min-height: 16px;
+}
+
+/* General button settings */
+button {
+    width: 100%;
+    padding: 13px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+/* Count Vowels button */
+.count-btn {
+    background-color: #4d716b;
+    color: #ffffff;
+    border: none;
+}
+
+.count-btn:hover {
+    background-color: #3b5b55;
+}
+
+/* Result container */
+.result {
+    background-color: #eef3f0;
+    border-radius: 10px;
+    padding: 24px;
+    text-align: center;
+    margin: 24px 0;
+}
+
+/* Result name */
+.result-label {
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+}
+
+/* Number of vowels */
+#vowel-count {
+    font-size: 42px;
+    font-weight: 700;
+    color: #4d716b;
+}
+
+/* Reset */
+.reset-btn {
+    background-color: transparent;
+    color: #555;
+    border: 1px solid #ccc;
+}
+
+.reset-btn:hover {
+    background-color: #f2f2f2;
+}
+
+/* Адаптация под мобильные устройства */
+@media (max-width: 480px) {
+    .container {
+        padding: 24px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+}

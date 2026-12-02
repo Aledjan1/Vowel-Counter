@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vowel Counter</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Vowel Counter</h1>
+      <p class="subtitle">Count the vowels in your text.</p>
+
+      <div class="input-group">
+        <label for="text-input">Enter your text</label>
+
+        <textarea
+          id="text-input"
+          placeholder="Type your text here..."
+        ></textarea>
+
+        <p id="error-message" class="error-message"></p>
+      </div>
+
+      <button id="count-btn" class="count-btn">Count Vowels</button>
+
+      <div class="result">
+        <p class="result-label">Total Vowels</p>
+        <span id="vowel-count">0</span>
+      </div>
+
+      <button id="reset-btn" class="reset-btn">Reset</button>
+    </main>
+    <script src="index.js"></script>
+  </body>
+</html>
